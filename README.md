@@ -13,10 +13,14 @@ More information is here..
 
 The current deliverables are as follows:
 
+
+- ✨ [dotfiles_ver4_omarchy](https://github.com/dollplayer2501/dotfiles_ver4_omarchy)
 - [dotfiles_ver3_terminal](https://github.com/dollplayer2501/dotfiles_ver3_terminal)
 - [dotfiles_ver3_window-manager](https://github.com/dollplayer2501/dotfiles_ver3_window-manager)
 
-I have installed and am currently using Qtile within an Xfce4 environment on EndeavourOS.
+I have installed and am currently using Qtile within an Xfce4 environment on EndeavourOS.  
+**And**  
+I am currently working on the environment settings for _Omarchy_ .
 
 
 ### #2: Creating a Conky theme
